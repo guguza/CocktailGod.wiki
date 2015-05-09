@@ -1,7 +1,7 @@
 Welcome to the CocktailGod wiki!
 
 "Cocktail God" - is a great catalogue of alcohol and non-alcohol beverages. Simple and attractive user interface, a good deal of amazing cocktails, new features of the Android L(NavigationDrawer, CardView, RecyclerView and so on).
-Images are downloaded from the Internet only once and then are compressed and stored in the cache of the SD card. Flexible settings help to find the right cocktail with less efforts and time consumption. Besides, you can push random button, that will show the detailed info of the random cocktail.Add beverages to the list of favourites? Just select the star in the toolbar, when the details are opened.
+Images are downloaded from the Internet only once and then are compressed and stored in the cache of the SD card. Database is pre-populated one. Flexible settings help to find the right cocktail with less efforts and time consumption. Besides, you can push random button, that will show the detailed info of the random cocktail.Add beverages to the list of favourites? Just select the star in the toolbar, when the details are opened.
 
 ![Main activity](https://pp.vk.me/c627325/v627325046/c5e/_0FKP__Ser8.jpg)
 
